@@ -1,7 +1,7 @@
 # Maintainer: Florian. M <florian.m@v38armageddon.net>
 
 pkgname=vincent-os-server-filesystem
-pkgver=2026.08.23
+pkgver=2026.11.06
 pkgrel=1
 pkgdesc='Vincent OS Server information files'
 arch=('any')
@@ -64,7 +64,7 @@ sha256sums=('01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b'
             'e03bede3d258d680548696623d5979c6edf03272e801a813c81ba5a5c64f4f82'
             'ed0cb4f1db4021f8c3b5ce78fdf91d2c0624708f58f36c9cf867f4d93c3bc6da'
             'e54626e74ed8fee4173b62a545ab1c3a3a069e4217a0ee8fc398d9933e9c1696'
-            '244f0718ee2a9d6862ae59d6c18c1dd1568651eada91a704574fa527fbac2b3a'
+            'd3fe86da5b7953ab7a4a06dfdde117bff365dc132ce5aa00d11a59c52c0767f2'
             '90d879374f77bac47f132164c1e7fc4892e994ff1d1ac376efa0c1c26ea37273'
             '4d7b647169063dfedbff5e1e22cee77bd1a4183dbcfd5e802e68939da4bbf733'
             '10189cc7cf9dd18982685717a27274f1b7e416cbdd977b11538a720fa7eb4465'
@@ -72,7 +72,7 @@ sha256sums=('01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b'
             '785c6c3614a27ae6115a27c1ca55bbf333654780997c4ba7e181172b021d1bf3'
             '153d848ed51f2774e5a1578ea08e0c8586ecc63f7562697e035b84247edb2f82'
             '26a3a34daa06e29b118b5187c000bccc8e52200a9233adba8eee1bd278521946'
-            '2e8e1d79edf1b9cfb03c57e9e73f60f3fb2b82f426d2baa0938e3eee16088b0f'
+            '4a86ec21403c918629ccbb683d970734f90c1e493e417fc6700c2a81dc405a9a'
             '402550dfdd48ee35b1de550f24574de771b0e389a734aba99e93bef52fa72fd8'
             '1979ee468511e65109234d9ab7f26e84f0f5f2a96c3ce18740d145049cfa43f4'
             '5557d8e601b17a80d1ea7de78a9869be69637cb6a02fbfe334e22fdf64e61d4c'
