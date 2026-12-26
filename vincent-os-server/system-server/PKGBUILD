@@ -1,0 +1,33 @@
+# Maintainer: v38armageddon
+# Contributor: Levente Polyak <anthraxx[at]archlinux[dot]org>
+# Contributor: Eli Schwartz <eschwartz@archlinux.org>
+
+pkgname=system-server
+pkgver=1
+pkgrel=3
+pkgdesc='Minimal package set to define a basic Vincent OS Server installation'
+url='https://vincent-os.v38armageddon.net'
+arch=('any')
+license=('GPL')
+replaces=('base')
+depends=(
+  # very very base
+  'vincent-os-server-filesystem' 'libgcc' 'glibc' 'bash' 'powershell-bin'
+
+  # POSIX tools
+  'coreutils' 'file' 'findutils' 'gawk' 'grep' 'procps-ng' 'sed' 'tar'
+
+  # standard linux toolset
+  'gettext' 'pciutils' 'psmisc' 'shadow' 'util-linux' 'bzip2' 'gzip' 'xz'
+
+  # distro defined requirements
+  'licenses' 'pacman' 'archlinux-keyring' 'systemd' 'systemd-sysvcompat' 'vincent-os-keyring'
+
+  # networking, ping, etc
+  'iputils' 'iproute2'
+)
+optdepends=(
+  'linux-hardened: bare metal support'
+)
+
+# vim:set sw=2 sts=-1 et:
