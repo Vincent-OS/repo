@@ -1,11 +1,11 @@
 pkgbase = vincent-os-server-skel
 	pkgdesc = Vincent OS skeleton package
 	pkgver = 1.0.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://vincent-os.v38armageddon.net
 	arch = any
 	license = EUPL-1.2
-	depends = vincent-os-filesystem
+	depends = vincent-os-server-filesystem
 	source = skel.tar.xz
 	sha256sums = 3337bc2f592ee15cf2dbd1271c00c258443627460586a706f020d90b8e06fcdf
 
