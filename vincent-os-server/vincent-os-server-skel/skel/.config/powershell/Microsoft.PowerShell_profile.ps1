@@ -6,3 +6,8 @@ function ls {
 function grep {
 	/usr/bin/grep --color=auto $args
 }
+
+# Launch server-manager
+if (-not ([Console]::IsInputRedirected -or [Console]::IsOutputRedirected)) {
+	/usr/bin/server-manager
+}

@@ -1,6 +1,6 @@
 # Maintainer: Florian. M <florian.m@v38armageddon.net>
 pkgname=vincent-os-server-skel
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="Vincent OS skeleton package"
 arch=('any')
@@ -8,7 +8,7 @@ license=('EUPL-1.2')
 url='https://vincent-os.v38armageddon.net'
 depends=('vincent-os-filesystem')
 source=("skel.tar.xz") # HACK: Make local archive for fuck knows why. THIS ACTION MUST BE MADE MANUALLY
-sha256sums=('22919d78d374b5b6d5c647d43648c4b78c8390e9ca6600fd73c591b4c5c5d85d')
+sha256sums=('3337bc2f592ee15cf2dbd1271c00c258443627460586a706f020d90b8e06fcdf')
 
 package () {
 	mkdir -p "${pkgdir}/etc/skel/" "${srcdir}/skel/"
