@@ -1,8 +1,8 @@
 # Maintainer: Florian. M <florian.m@v38armageddon.net>
 pkgname="server-manager"
-pkgver=1.0
-_pkgver=1.0-hotfix
-pkgrel=3
+pkgver=1.0.1
+_pkgver=1.0.1
+pkgrel=1
 pkgdesc="TUI Server Manager tool to manage Vincent OS Server."
 url="https://github.com/Vincent-OS/server-manager"
 license=("EUPL-1.2")
@@ -13,7 +13,7 @@ depends=(
 source=(
 	"$url/releases/download/v$_pkgver/server-manager-linux-standalone.tar.zst"
 )
-sha256sums=('5537df62af05f9e7745dc27de512a479dde11c9ef3bea2b4260d7f856cb2ddb5')
+sha256sums=('aca20accdae2acafdd7f4a7195c8bc0efb7f4393b01a7014fc82b35a8444f59d')
 options=(!strip)
 _srcdir="usr/lib/server-manager"
 
