@@ -1,24 +1,14 @@
 pkgbase = sudo-rs-compat
 	pkgdesc = Compatibility layer for sudo-rs
 	pkgver = 1.0
-	pkgrel = 1
+	pkgrel = 3
 	url = https://vincent-os.v38armageddon.net
 	arch = x86_64
-	license = MS-PL
 	depends = sudo-rs
+	conflicts = sudo
 	backup = etc/pam.d/sudo
 	backup = etc/sudoers
-
-pkgname = sudo-rs-compat
-pkgbase = sudo-rs-compat
-	pkgdesc = Compatibility layer for sudo-rs
-	pkgver = 1.0
-	pkgrel = 2
-	url = https://vincent-os.v38armageddon.net
-	arch = x86_64
-	license = MS-PL
-	depends = sudo-rs
-	backup = etc/pam.d/sudo
-	backup = etc/sudoers
+	source = sudo
+	sha256sums = SKIP
 
 pkgname = sudo-rs-compat

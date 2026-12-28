@@ -1,20 +1,25 @@
 # Maintainer: Florian. M <florian.m@v38armageddon.net>
 pkgname=sudo-rs-compat
 pkgver=1.0
-pkgrel=2
+pkgrel=3
 pkgdesc="Compatibility layer for sudo-rs"
 arch=('x86_64')
 url="https://vincent-os.v38armageddon.net"
-license=('MS-PL')
 depends=('sudo-rs')
+conflicts=('sudo')
 backup=(
 	'etc/pam.d/sudo'
 	'etc/sudoers'
 )
+source=(
+	'sudo'
+)
+sha256sums=('SKIP')
 
 package() {
-	mkdir -p "$pkgdir/usr/bin"
+	mkdir -p "$pkgdir/usr/bin" "$pkgdir/etc/pam.d"
 	ln -s "/usr/bin/sudo-rs" "$pkgdir/usr/bin/sudo"
 	ln -s "/usr/bin/sudoedit-rs" "$pkgdir/usr/bin/sudoedit"
 	ln -s "/usr/bin/visudo-rs" "$pkgdir/usr/bin/visudo"
+	install -m 0644 "$srcdir/sudo" "$pkgdir/etc/pam.d/sudo"
 }

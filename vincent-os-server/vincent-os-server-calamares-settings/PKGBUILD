@@ -18,8 +18,8 @@ options=(!strip !emptydirs)
 source=("git+$url")
 sha256sums=('SKIP')
 
-# Is this correct?
 prepare() {
+  cd "$srcdir/calamares-settings"
   git checkout server
 }
 

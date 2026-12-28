@@ -1,0 +1,39 @@
+# Maintainer: Florian. M <florian.m@v38armageddon.net>
+pkgname="setup-server"
+pkgver=1.0
+_pkgver=1.0
+pkgrel=1
+pkgdesc="Vincent OS Installation Setup"
+url="https://github.com/Vincent-OS/setup"
+license=("EUPL-1.2")
+arch=('x86_64')
+depends=(
+	'dotnet-runtime-10.0'
+	'powershell-bin'
+	'util-linux'
+	'e2fsprogs'
+	'dosfstools'
+	'grub'
+	'efibootmgr'
+	'mkinitcpio'
+	'squashfs-tools'
+	'cryptsetup'
+	'os-prober'
+	'gptfdisk'
+)
+optdepends=(
+	'lvm2: Logical Volume Manager 2 utilities'
+)
+source=(
+	"$url/releases/download/v$_pkgver/setup-server-linux-standalone.tar.xz"
+)
+sha256sums=('f54e073180191e7de8b201378d50901084ed38653c3e06a877f97919ac61e721')
+options=(!strip)
+_srcdir="usr/lib/Setup"
+
+package() {
+	mkdir -p "$pkgdir/usr/lib/Setup"  "$pkgdir/usr/bin"
+	cp -a "$pkgsrc"* "$pkgdir/$_srcdir"
+	chmod 755 "$pkgdir/$_srcdir/Setup"
+	ln -s "/usr/lib/Setup/Setup" "$pkgdir/usr/bin/Setup"
+}
