@@ -1,6 +1,6 @@
 # Maintainer: Florian. M <florian.m@v38armageddon.net>
 pkgname=vincent-os-server-filesystem
-pkgver=2026.12.26
+pkgver=2026.12.28
 pkgrel=1
 pkgdesc='Vincent OS Server information files'
 arch=('any')
@@ -80,7 +80,7 @@ sha256sums=('01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b'
             '6e13705ac4d6f69cdba118c6b70c722346fd3c45224133e6bbfe28aca719563c'
             '63c60bdeaded1a2f0e98f2011255c77964c8a8f1e2bed4bb3ff57134d20cb3d0'
             'f2ce38f66f1b0cf301dfde3cce7d327e0c1200c65752e7c4de0efd521ed5a135'
-            '66a8eb40762f45fed8720ee6c1ff5c1a3a654cc3ac03c87739c4cb4084dc482f'
+            '114675bc2f195535a03d36ad6693ef24aa8b4b97f640ea18b6a1a19546938a73'
             '847a804a1e2a6db4741b004586c7f37e9d94c867cc64e6fcf0605ab629214367'
             'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
             'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
