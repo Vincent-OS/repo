@@ -3,3 +3,4 @@ src/
 *.tar.*
 pkg/
 *.deb
+vincent-os/vincent-os-calamares/calamares
